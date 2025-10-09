@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Topology Aware MPC with Local Geometric Memory</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: white;
+            color: #333;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2em;
+            margin-bottom: 30px;
+        }
+
+        .authors {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 1.1em;
+        }
+
+        h2 {
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .video-container {
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .video-placeholder {
+            width: 100%;
+            height: 500px;
+            background: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #ddd;
+        }
+
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .image-placeholder {
+            width: 100%;
+            height: 200px;
+            background: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #ddd;
+        }
+
+        .citation {
+            background: #f8f8f8;
+            padding: 20px;
+            margin: 30px 0;
+            font-family: monospace;
+            font-size: 0.9em;
+            border-left: 3px solid #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Paper Title Goes Here</h1>
+    
+    <div class="authors">
+      Anonymous
+        <!-- Author Name<sup>1</sup>, Author Name<sup>2</sup>, Author Name<sup>3</sup><br>
+        <sup>1</sup>Institution, <sup>2</sup>Institution, <sup>3</sup>Institution -->
+    </div>
+
+    <h2>Abstract</h2>
+    <p>
+        Navigating complex environments using vision
+alone remains a challenging problem, and traditionally requires
+globally-consistent 3D maps. Recent advances in topological
+approaches to visual navigation have shown promise, but they
+are either limited to teach-and-repeat tasks or are dependent
+on learnt controllers that may not generalise well. Moreover,
+without a globally-consistent geometric map, the inherent task
+of iteratively reaching topological sub-goals can often lead to
+path deviations and collisions due to inaccurate waypoints and
+single frame-based predictions respectively. In this work, we
+address the challenges of local trajectory planning in the context
+of object-level topological navigation. First, we propose a novel
+interface between topological global path planning and local
+control, aimed at robustness to object sub-goal inaccuracies.
+Specifically, we present an MPC-based local trajectory planning
+method that explicitly optimises for the global path planning
+costs of multiple object sub-goals. Secondly, we expand the
+robot’s instantaneous spatial understanding through a local
+geometric memory module based on VGGT, which particularly
+helps in avoiding obstacles that recently went out of the robot’s
+view. Altogether, our proposed controller substantially outper-
+forms state-of-the-art on the tasks of repeating the teach run
+and reaching previously seen-but-unvisited goals, as validated
+through benchmark comparisons in photorealistic simulation
+and real-world demonstrations. The source code will be made
+publicly available.
+    </p>
+
+    <div class="video-container">
+        <div class="video-placeholder">
+            Video Placeholder
+        </div>
+    </div>
+
+    <h2>Method</h2>
+    <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+    </p>
+
+    <div class="image-grid">
+        <div class="image-placeholder">Image 1</div>
+        <div class="image-placeholder">Image 2</div>
+        <div class="image-placeholder">Image 3</div>
+    </div>
+
+    <h2>Results</h2>
+    <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+    </p>
+
+    <div class="image-grid">
+        <div class="image-placeholder">Result 1</div>
+        <div class="image-placeholder">Result 2</div>
+        <div class="image-placeholder">Result 3</div>
+        <div class="image-placeholder">Result 4</div>
+    </div>
+
+    <h2>Citation</h2>
+    <div class="citation">
+@article{anonymous2025,
+  title={Paper Title},
+  author={Anonymous},
+  journal={Under Review},
+  year={2025}
+}
+    </div>
+
+</body>
+</html>
